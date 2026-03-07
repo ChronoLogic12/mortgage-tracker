@@ -1,19 +1,7 @@
-import type { mortgageData } from "./data";
-
-export const calculateTotalRemainingScale = (chartData: typeof mortgageData) => {
-	const values = chartData.map((d) => d.totalRemaining);
-	const min = Math.min(...values);
-	const max = Math.max(...values);
-	const padding = (max - min) * 0.1;
-
-	return [min, max, padding];
-};
-
-export const calculateDifferenceToPreviousScale = (chartData: typeof mortgageData) => {
-	const values = chartData.map((d) => d.differenceToPrevious);
-	const min = Math.min(...values);
-	const max = Math.max(...values);
-	const padding = (max - min) * 0.1;
-
-	return [min, max, padding];
-};
+export const calculateScale = (values: (number | null)[]): [number, number, number] => {
+	const known = values.filter((v): v is number => v !== null)
+	const min = Math.min(...known)
+	const max = Math.max(...known)
+	const padding = (max - min) * 0.1
+	return [min, max, padding]
+}

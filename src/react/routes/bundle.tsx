@@ -1,11 +1,10 @@
-import { createBrowserRouter, createRoutesFromElements, Route } from "react-router";
-import { Home } from "../routes/home/index";
+import { createBrowserRouter, createRoutesFromElements, Navigate, Route } from "react-router";
 import { MortgageTracker } from "../routes/mortgage-tracker/index";
 
 const routes = createRoutesFromElements(
 	<>
-		<Route index Component={Home} />
-		<Route path="mortgage-tracker" Component={MortgageTracker} />
+		<Route path="/" Component={MortgageTracker} />
+		<Route path="/mortgage-tracker" element={<Navigate to="/" replace />} />
 	</>,
 );
 
