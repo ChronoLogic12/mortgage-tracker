@@ -90,5 +90,37 @@
   {
     "date": "2026-03-01",
     "totalRemaining": 96352.99
+  },
+  {
+    "date": "2026-04-01",
+    "totalRemaining": null
+  },
+  {
+    "date": "2026-05-01",
+    "totalRemaining": null
+  },
+  {
+    "date": "2026-06-01",
+    "totalRemaining": null
+  },
+  {
+    "date": "2026-07-01",
+    "totalRemaining": null
+  },
+  {
+    "date": "2026-08-01",
+    "totalRemaining": null
+  },
+  {
+    "date": "2026-09-01",
+    "totalRemaining": 94126.15
+  },
+  {
+    "date": "2026-10-01",
+    "totalRemaining": 93755.92
+  },
+  {
+    "date": "2026-11-01",
+    "totalRemaining": 93371.65
   }
 ]
